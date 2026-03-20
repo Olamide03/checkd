@@ -9,8 +9,15 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.9.0",
+    "@supabase/supabase-js": "^2.99.1",
+    "chess.js": "^1.4.0",
+    "firebase": "^12.11.0",
+    "framer-motion": "^12.36.0",
+    "lucide-react": "^0.577.0",
     "next": "16.1.6",
     "react": "19.2.3",
+    "react-chessboard": "^5.10.0",
     "react-dom": "19.2.3"
   },
   "devDependencies": {

@@ -1,0 +1,674 @@
+[
+  {
+    "opening": "Alapin Sicilian",
+    "variations": [
+      {
+        "name": "Central Stranglehold",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d6 5. d5 Ne5 6. f4 Nd7 7. Nf3"
+      },
+      {
+        "name": "Queen Detonator",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d5 5. exd5 Qxd5 6. Nf3 Bg4 7. Nc3 Qd8 8. d5 Ne5 9. Nxe5 Bxd1 10. Bb5+ Qd7 11. Bxd7+ Kd8 12. Kxd1"
+      },
+      {
+        "name": "Knight Crusher",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d6 5. d5 Ne5 6. f4 Ng6 7. Nf3 Nf6 8. e5 dxe5 9. fxe5 Nxd5 10. Bb5+ Bd7 11. Qxd5 Qa5+ 12. Nc3"
+      },
+      {
+        "name": "Center Steamroll",
+        "moves": "1. e4 c5 2. c3 d6 3. d4 cxd4 4. cxd4 Nf6 5. Nc3 Nc6 6. d5 Ne5 7. f4 Ng6 8. Nf3"
+      },
+      {
+        "name": "Pawn Forkstorm",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d6 5. d5 Ne5 6. f4 Ng6 7. Nf3 e6 8. dxe6 Bxe6 9. f5"
+      },
+      {
+        "name": "Royal Shockwave",
+        "moves": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 cxd4 5. cxd4 Nc6 6. Nf3 Bg4 7. Nc3 Qa5 8. d5 Ne5 9. Bb5+ Nd7 10. O-O"
+      },
+      {
+        "name": "Castling Coffin",
+        "moves": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 6. Qa4+ Nc6 7. Bc4 Qe4+ 8. Be3 Bxf3 9. Nd2 Qg4 10. Nxf3 Qxg2 11. Ke2 e6 12. Ba6 O-O-O 13. Qxc6+ Kb8 14. Qxb7#"
+      },
+      {
+        "name": "Rook Reaper",
+        "moves": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 6. Qa4+ Nc6 7. Bc4 Qe4+ 8. Be3 Bxf3 9. Nd2 Qg4 10. Nxf3 Qxg2 11. Ke2 e6 12. Ba6 Rb8 13. Bxb7 Rxb7 14. Qxc6+ Rd7 15. Rhg1 Qh3 16. Ne5"
+      },
+      {
+        "name": "Pawn Steamroller",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d6 5. d5 Ne5 6. f4 Ng6 7. Nf3 Nf6 8. e5 dxe5 9. fxe5 Nd7 10. e6 fxe6 11. dxe6 Nf6 12. Qa4+ Nd7 13. exd7+"
+      },
+      {
+        "name": "Shattered Fortress",
+        "moves": "1. e4 c5 2. c3 e6 3. d4 d5 4. exd5 exd5 5. Bb5+ Nc6 6. Nf3 Bd7 7. O-O Nf6 8. Bg5 Be7 9. dxc5 Bxc5 10. Re1+ Be7 11. Bxf6 gxf6 12. Qxd5"
+      },
+      {
+        "name": "Fianchetto Squeeze",
+        "moves": "1. e4 c5 2. c3 g6 3. d4 cxd4 4. cxd4 Bg7 5. Nc3 d6 6. Nf3"
+      },
+      {
+        "name": "Harmonious Center",
+        "moves": "1. e4 c5 2. c3 d6 3. d4 cxd4 4. cxd4 Nf6 5. Nc3 e6 6. Nf3 Be7 7. Bd3 O-O 8. O-O"
+      },
+      {
+        "name": "French Squeeze",
+        "moves": "1. e4 c5 2. c3 e6 3. d4 cxd4 4. cxd4 d5 5. e5 Nc6 6. Nf3 Bb4+ 7. Nc3"
+      },
+      {
+        "name": "D-Pawn Ram",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 e6 5. d5 exd5 6. exd5 Ne5 7. Nc3"
+      },
+      {
+        "name": "F7 Teaser",
+        "moves": "1. e4 c5 2. c3 e5 3. Nf3 Nc6 4. Bc4"
+      },
+      {
+        "name": "Space Clamp",
+        "moves": "1. e4 c5 2. c3 e6 3. d4 cxd4 4. cxd4 d5 5. e5 Nc6 6. Nf3 Nge7 7. Nc3"
+      },
+      {
+        "name": "Fork Carnival",
+        "moves": "1. e4 c5 2. c3 Nc6 3. d4 cxd4 4. cxd4 d5 5. exd5 Qxd5 6. Nf3 Bg4 7. Nc3 Bxf3 8. gxf3 Qxd4 9. Qxd4 Nxd4 10. Nb5 Nc2+ 11. Kd1 Nxa1 12. Nc7+ Kd7 13. Nxa8"
+      },
+      {
+        "name": "Safe Trapline",
+        "moves": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 6. Qa4+ Nc6 7. Bc4 Qd7 8. dxc5 Bxf3 9. gxf3 e6 10. Be3"
+      },
+      {
+        "name": "Rook Awakening",
+        "moves": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 6. Qa4+ Bd7 7. Qb3 Qxb3 8. axb3"
+      },
+      {
+        "name": "Knight Net",
+        "moves": "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Nf3 Nc6 5. Bc4 Nb6 6. Bb3"
+      },
+      {
+        "name": "Advance Bastion",
+        "moves": "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Nf3 e6 5. d4 cxd4 6. cxd4 d6 7. Bc4 Nc6 8. O-O"
+      }
+    ]
+  },
+  {
+    "opening": "Albin Countergambit",
+    "variations": [
+      {
+        "name": "Bishop Snatch",
+        "moves": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1"
+      },
+      {
+        "name": "Phantom Knight",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ 8. Rxg1 Bg4+ 9. Kf2 Qxd1"
+      },
+      {
+        "name": "Vanguard Pawn",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. Bxb4 exf2+ 8. Ke2 Qxd1+ 9. Kxd1 Nxb4"
+      },
+      {
+        "name": "Knight Trap",
+        "moves": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4 6. Ne5 Bxc3+ 7. bxc3 f6 8. Qa4+ b5"
+      },
+      {
+        "name": "King's Lure",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Kxf2 Qxd1"
+      },
+      {
+        "name": "Center Seizure",
+        "moves": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4"
+      },
+      {
+        "name": "Rook Heist",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ 8. Ke1 Qh4+ 9. g3 Qe4+ 10. Be2 Qxh1"
+      },
+      {
+        "name": "Queen's Foray",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. fxe3 Qh4+ 7. g3 Qe4 8. Qf3 Bxd2+ 9. Nxd2 Qxe5"
+      },
+      {
+        "name": "Pawn Grab",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Be2 Nxe5"
+      },
+      {
+        "name": "Royal Shuffle",
+        "moves": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nc3 Qxd4 5. Qxd4 exd4 6. Nb5 Bb4+ 7. Bd2 Bxd2+ 8. Kxd2 Na6"
+      },
+      {
+        "name": "Queen Invasion",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. fxe3 Qh4+ 7. g3 Qe4 8. Nf3 Qxe3+ 9. Be2 Bxd2+ 10. Nbxd2 Nc6"
+      },
+      {
+        "name": "Classic Build",
+        "moves": "1. d4 d5 2. c4 e5 3. e3 exd4 4. exd4 Nf6 5. Nc3 Bb4 6. Nf3 O-O"
+      },
+      {
+        "name": "E-File Hunt",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Qxd2 Bg4 9. Qxd8+ Rxd8 10. Nbd2 Nge7"
+      },
+      {
+        "name": "Bishop Anchor",
+        "moves": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. Bd2 Bxc4 8. O-O-O Nb4 9. a3 Na2+ 10. Nxa2 Bxa2"
+      },
+      {
+        "name": "Siege Tactics",
+        "moves": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. e3 exd4 5. exd4 Nc6 6. Nf3 Bg4 7. Be2 Bb4+ 8. Nc3 Bxf3 9. Bxf3 Qc4 10. Bxc6+ bxc6 11. Qe2+ Qxe2+ 12. Kxe2 O-O-O 13. Be3 Ne7"
+      },
+      {
+        "name": "Castle Strong",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. a3 Bg4 6. Nbd2 Qe7 7. h3 Bxf3 8. Nxf3 O-O-O"
+      },
+      {
+        "name": "Battery Ram",
+        "moves": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Be6 6. Bg2 Qd7 7. O-O O-O-O 8. Nbd2 h5"
+      }
+    ]
+  },
+  {
+    "opening": "Bishop's Opening",
+    "variations": [
+      {
+        "name": "Queen Forklift",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Bxf2+ 6. Kf1 O-O 7. Qxe4"
+      },
+      {
+        "name": "Rook Lasso",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6 6. O-O Nxc4 7. Re1+ Be7 8. Qxg7 Rf8 9. Bh6"
+      },
+      {
+        "name": "Ghost Gambit",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. e5 Ng4 6. h3 Nxf2 7. Kxf2 d3+ 8. Kf1 dxc2 9. Qxc2"
+      },
+      {
+        "name": "Trinity Strike",
+        "moves": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3 6. Bxf7+ Kxf7 7. Ne5+ Ke8 8. Qh5+ Ke7 9. Qf7#"
+      },
+      {
+        "name": "Decoy Heist",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d5 5. Bxd5 Nc5 6. Bxf7+ Ke7 7. Bg5+ Kxf7 8. Bxd8"
+      },
+      {
+        "name": "Knight Cage",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 Nc6 4. d5 Nd4 5. c3 b5 6. Bd3 Bc5 7. cxd4 Bxd4 8. Nf3"
+      },
+      {
+        "name": "Trinity Heist",
+        "moves": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3 6. Bxf7+ Kxf7 7. Ne5+ dxe5 8. Qxd8"
+      },
+      {
+        "name": "Castle Crusher",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 d6 4. dxe5 dxe5 5. Qxd8+ Kxd8 6. Nf3 Nc6 7. Ng5 Be6 8. Bxe6 fxe6 9. Nf7+ Ke7 10. Nxh8"
+      },
+      {
+        "name": "C7 Cyclone",
+        "moves": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1 d6 7. Qxg7 Be6 8. Nxc7+ Kd7 9. Nxe6 Nge7 10. Nh3"
+      },
+      {
+        "name": "Fork Cascade",
+        "moves": "1. e4 e5 2. Bc4 Bc5 3. d4 Bxd4 4. Nf3 Nc6 5. Nxd4 Nxd4 6. Be3 Nc6 7. Qg4 Qf6 8. Nc3 d5 9. Qg3 dxc4 10. Nd5 Qg6 11. Nxc7+ Kd8 12. Nxa8 Qxg3 13. O-O-O+ Bd7 14. fxg3"
+      },
+      {
+        "name": "Decoy Fork",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Nc6 5. Bxf7+ Kxf7 6. Qd5+ Ke8 7. Qxe4"
+      },
+      {
+        "name": "H7 Crush",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nf6 6. Nc3 Nc6 7. Qh4 Be7 8. Bg5 O-O 9. O-O-O d6 10. Bd3"
+      },
+      {
+        "name": "F-File Fracture",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 d5 4. dxe5 dxc4 5. Qxd8+ Kxd8 6. exf6 gxf6 7. Nc3"
+      },
+      {
+        "name": "Shattered Kingside",
+        "moves": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 d6 6. Nd5 h6 7. Bxf6 gxf6 8. Ne2"
+      },
+      {
+        "name": "H-File Clamp",
+        "moves": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 h6 6. Bh4 g5 7. Bg3 d6 8. h4 g4 9. h5"
+      },
+      {
+        "name": "Flexible Fortress",
+        "moves": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bb4 5. Ne2 O-O 6. O-O"
+      },
+      {
+        "name": "Bishop Cull",
+        "moves": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 O-O 6. Nd5 Be7 7. Nxe7+ Qxe7 8. Ne2"
+      },
+      {
+        "name": "Queenside Shatter",
+        "moves": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. e5 d5 6. Bb5 Ne4 7. Nxd4 Bd7 8. Bxc6 bxc6 9. O-O"
+      },
+      {
+        "name": "Knight Blitz",
+        "moves": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Ke7 10. Qxe6+"
+      }
+    ]
+  },
+  {
+    "opening": "Caro-Kann",
+    "variations": [
+      {
+        "name": "Resilient Core",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6 6. b4 a5 7. b5 Nxe5 8. Bb2 f6 9. Bxe5 fxe5 10. Qh5+ g6 11. Qxe5 Nf6"
+      },
+      {
+        "name": "d4 Heist",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. h3 Bxf3 8. Qxf3 Nxd4 9. Qd3 Nc6"
+      },
+      {
+        "name": "King Hunt",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. c3 e6 7. b4 a5 8. Bb5 Bd7 9. Bxc6 Bxc6"
+      },
+      {
+        "name": "Structure Break",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. h3 Bxf3 8. gxf3 Qb6"
+      },
+      {
+        "name": "Pawn Wedge",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. Be2 e6 9. O-O Qb6"
+      },
+      {
+        "name": "Exchange Sac",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6 6. b4 a5 7. Bb2 axb4 8. axb4 Rxa1 9. Bxa1 Nxb4"
+      },
+      {
+        "name": "Queen's Fork",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. cxd5 Nxd5 8. Bc4 Nxc3 9. bxc3 Qc7"
+      },
+      {
+        "name": "Pawn Snatcher",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. h3 Bxf3 9. Bxf3 Qb6 10. Be3 Qxb2 11. Nd2 Bb4"
+      },
+      {
+        "name": "Pin Counter",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6"
+      },
+      {
+        "name": "Kingside Focus",
+        "moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5 6. h4 Bg4 7. Be2 e6 8. Nf3 Bd6"
+      },
+      {
+        "name": "d4 Pressure",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. O-O Nge7 9. Nc3 Nf5 10. Be3 Be7 11. a3 O-O"
+      },
+      {
+        "name": "h-Pawn Rush",
+        "moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5 6. Nf3 h4 7. Ne2 Bg4"
+      },
+      {
+        "name": "Open Gamble",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6 6. Bxh6 gxh6 7. Nf3 Qb6"
+      },
+      {
+        "name": "Center Strike",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3 e5 7. dxe5 Nxe5"
+      },
+      {
+        "name": "Solid Panov",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. cxd5 Nxd5 6. Nc3 Nc6 7. Nf3 Bf5 8. Bc4 e6"
+      },
+      {
+        "name": "Mainline Caro",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 9. Ngf3 Bd6 10. Bxd6 Qxd6 11. O-O O-O"
+      },
+      {
+        "name": "File Opener",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. b4 a5 7. c3 axb4 8. cxb4 Bd7 9. Bxc6 Bxc6"
+      },
+      {
+        "name": "Knight Anchor",
+        "moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8. Qc2 Re8+ 9. Ne2 h5 10. Be3 Nd7 11. O-O-O Nf8"
+      },
+      {
+        "name": "Pin & Battery",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4 6. O-O Nc6 7. c3 e6 8. h3 Bh5 9. Bg5 Bd6 10. Nbd2 h6 11. Bh4 Qc7"
+      },
+      {
+        "name": "Chaos Gambit",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. Nf3 Bg4 7. Be3 Nf5 8. Bf2 g5 9. fxg5 e6"
+      },
+      {
+        "name": "Active Check",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4./dxc5 Nc6 5. Nf3 Bg4 6. Bb5 Qa5+ 7. Nc3 e6"
+      },
+      {
+        "name": "Future File",
+        "moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4 6. O-O Nc6 7. c3 e6 8. Bg5 Be7 9. Nbd2 O-O 10. Qc2 h6 11. Bh4 Rc8"
+      },
+      {
+        "name": "d4 Siege",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. O-O Nge7 9. Nc3 Nf5 10. Be3 Be7 11. h3 Bxf3 12. Bxf3 O-O 13. Rc1 f6 14. exf6 Bxf6"
+      },
+      {
+        "name": "Queen Rampage",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. Bxc6+ bxc6 7. b4 a5 8. c3 axb4 9. cxb4 Qh4 10. Bd2 Qe4+ 11. Qe2 Qxg2 12. Qf3 Qg6"
+      },
+      {
+        "name": "Bishop Target",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. Nf3 Bg4 7. Be2 e6 8. Be3 Nf5"
+      },
+      {
+        "name": "Knight Journey",
+        "moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Nf3 Bd6 7. Bd3 O-O 8. O-O Re8 9. h3 Nd7 10. c3 Nf8"
+      },
+      {
+        "name": "Kingside March",
+        "moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8. Qc2 Re8+ 9. Ne2 h5 10. O-O h4 11. h3 Nd7 12. Be3 Nf8"
+      },
+      {
+        "name": "Knight Hop",
+        "moves": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. Be3 Ne7 7. c3 Nf5 8. Bd4 Bd7"
+      }
+    ]
+  },
+  {
+    "opening": "Danish Gambit",
+    "variations": [
+      {
+        "name": "Bishop Gift",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Bb4+ 6. Nc3 Nf6 7. Qb3 O-O 8. Qxb4"
+      },
+      {
+        "name": "Bishop Onslaught",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Bb4+ 6. Nc3 Qe7 7. Ne2 Qxe4 8. Qb3 Bxc3+ 9. Bxc3 Qg6 10. O-O"
+      },
+      {
+        "name": "King's Gambit",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 d5 7. exf6 dxc4 8. Qxd8+ Kxd8 9. fxg7 Bxg7 10. Bxg7 Rg8 11. Bf6+"
+      },
+      {
+        "name": "Greedy Mate",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Bb4+ 6. Nc3 Nf6 7. Qb3 Bxc3+ 8. Qxc3 O-O 9. Nf3 Nc6 10. O-O Nxe4 11. Qxg7#"
+      },
+      {
+        "name": "Rook Snatch",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 Qe7 7. Qe2 Ng8 8. Nc3 Nc6 9. Nd5 Qd8 10. Nf6+ gxf6 11. exf6+ Nge7 12. fxe7 Qxe7 13. Bxh8"
+      },
+      {
+        "name": "Rook Forker",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 d5 7. exf6 Bb4+ 8. Bc3 Bxc3+ 9. Nxc3 dxc4 10. fxg7 Qxd1+ 11. Rxd1 Rg8 12. Nd5 Na6 13. Nf6+ Ke7 14. Nxg8+"
+      },
+      {
+        "name": "Sacrificial Fury",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 Qe7 7. Qe2 Ng8 8. Nc3 Nc6 9. Nd5 Qd8 10. Nf6+ gxf6 11. exf6+ Be7 12. fxe7 Qxe7 13. Bxh8"
+      },
+      {
+        "name": "Royal Skewer",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 d5 7. exf6 Bb4+ 8. Bc3 Bxc3+ 9. Nxc3 dxc4 10. fxg7 Qxd1+ 11. Rxd1 Rg8 12. Nd5 Rxg7 13. Nxc7+"
+      },
+      {
+        "name": "Easy Space",
+        "moves": "1. e4 e5 2. d4 Nc6 3. d5 Nce7 4. Nf3"
+      },
+      {
+        "name": "Safe Recapture",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 d3 4. Bxd3"
+      },
+      {
+        "name": "Knight Blunder",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 Nh5 7. Qxh5"
+      },
+      {
+        "name": "Center Play",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3"
+      },
+      {
+        "name": "Tricky Endgame",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 d5 6. Bxd5 Nf6 7. Bxf7+ Kxf7 8. Qxd8 Bb4+ 9. Qd2 Bxd2+ 10. Nxd2"
+      },
+      {
+        "name": "Pawn Promotion",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 d5 7. exf6 dxc4 8. Qxd8+ Kxd8 9. fxg7 Bb4+ 10. Nc3 Rg8 11. O-O-O+ Bd7 12. Nd5"
+      },
+      {
+        "name": "Central Siege",
+        "moves": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Bb4+ 6. Nc3 Nf6 7. Qb3 Bxc3+ 8. Qxc3 O-O 9. Nf3 Nc6 10. O-O d6 11. Rfe1"
+      }
+    ]
+  },
+  {
+    "opening": "English",
+    "variations": [
+      {
+        "name": "Knight Trap",
+        "moves": "1. c4 Nf6 2. Nc3 e6 3. e4 Bb4 4. e5 Bxc3 5. bxc3 Ne4 6. Qg4 Ng5 7. h4"
+      },
+      {
+        "name": "Sacrificial Fork",
+        "moves": "1. c4 e5 2. Nc3 Nc6 3. Nf3 Bc5 4. Nxe5 Nxe5 5. d4 Nxc4 6. dxc5"
+      },
+      {
+        "name": "Royal Heist",
+        "moves": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 d6 6. Nd5 Nxd5 7. cxd5 Ne7 8. Qa4+ Bd7 9. Qxb4"
+      },
+      {
+        "name": "Center Punisher",
+        "moves": "1. c4 d5 2. cxd5 Qxd5 3. Nc3 Qd8 4. Nf3 Nf6 5. d4 e6 6. e4 Bb4 7. Bd3"
+      },
+      {
+        "name": "G-Pawn Raid",
+        "moves": "1. c4 Nf6 2. Nc3 e6 3. e4 Bb4 4. e5 Ng8 5. Qg4"
+      },
+      {
+        "name": "Attack and Capture",
+        "moves": "1. c4 Nf6 2. Nc3 e6 3. e4 d5 4. e5 Nfd7 5. cxd5 Nxe5 6. d4 Ng6 7. dxe6 Bxe6 8. d5"
+      },
+      {
+        "name": "Bishop Outpost",
+        "moves": "1. c4 e5 2. Nc3 f5 3. d4 e4 4. Bf4 Nf6 5. e3"
+      },
+      {
+        "name": "Bishop Pair Gambit",
+        "moves": "1. c4 e5 2. Nc3 Bb4 3. Nd5 Bc5 4. e3 c6 5. d4 cxd5 6. dxc5"
+      },
+      {
+        "name": "Bishop Chase",
+        "moves": "1. c4 e5 2. Nc3 Bc5 3. e3 Nf6 4. d4 exd4 5. exd4"
+      },
+      {
+        "name": "Mirror Game",
+        "moves": "1. c4 Nf6 2. Nc3 g6 3. g3 Bg7 4. Bg2 O-O 5. d4 d6 6. Nf3 Nbd7 7. O-O"
+      },
+      {
+        "name": "Great Snake",
+        "moves": "1. c4 g6 2. Nc3 Bg7 3. g3 d6 4. Bg2 Nf6 5. Nf3 O-O 6. O-O"
+      },
+      {
+        "name": "Symmetry Break",
+        "moves": "1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 Nf6 6. d4 cxd4 7. Nxd4 O-O 8. O-O"
+      },
+      {
+        "name": "Pin Breaker",
+        "moves": "1. c4 c6 2. Nf3 d5 3. e3 Nf6 4. Nc3 Bg4 5. Qb3 Qb6 6. Ne5"
+      },
+      {
+        "name": "Slow Squeeze",
+        "moves": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 d6 6. Nd5 Bc5 7. a3 a5 8. b3"
+      },
+      {
+        "name": "Bishop Sniper",
+        "moves": "1. c4 e5 2. Nc3 d6 3. Nf3 f5 4. g3 Nf6 5. Bg2"
+      },
+      {
+        "name": "Central Trade",
+        "moves": "1. c4 Nf6 2. Nc3 e6 3. e4 d5 4. e5 d4 5. exf6 dxc3 6. bxc3 Qxf6 7. Nf3"
+      },
+      {
+        "name": "Laser Bishop",
+        "moves": "1. c4 e6 2. Nc3 d5 3. e3 Nf6 4. Nf3 Be7 5. b3 O-O 6. Bb2 c5 7. cxd5 exd5 8. d4"
+      }
+    ]
+  },
+  {
+    "opening": "Englund Gambit",
+    "variations": [
+      {
+        "name": "Free Bishop",
+        "moves": "1. d4 e5 2. Bf4 exf4"
+      },
+      {
+        "name": "Bishop Snatch",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Nbd2 Qxf4 6. e3 Qb4"
+      },
+      {
+        "name": "Bishop Heist",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Nc3 Qxf4 6. e3 Qb4"
+      },
+      {
+        "name": "Corner Mate",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Bc3 Bb4 7. Qd2 Bxc3 8. Qxc3 Qc1#"
+      },
+      {
+        "name": "Pin Mate",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Qd2 Qxb2 6. Qc3 Bb4 7. Bd2 Bxc3 8. Bxc3 Qc1#"
+      },
+      {
+        "name": "Queen Snare",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Nc3 Bb4 7. Nd5 Bxd2+ 8. Nxd2 Nb4 9. Nxc7+ Kd8 10. Nxa8 Nxc2+ 11. Qxc2 Qxc2"
+      },
+      {
+        "name": "Rook Raider",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Bc3 Bb4 7. Qd2 Bxc3 8. Nxc3 Qxa1+ 9. Qd1 Qxc3+"
+      },
+      {
+        "name": "Knight Trap",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Nc3 Qxf4 6. Nd5 Qe4 7. Nxc7+ Kd8 8. Nxa8 Nxe5 9. Nxe5 Qxe5"
+      },
+      {
+        "name": "Bishop Jab",
+        "moves": "1. d4 e5 2. d5 Nf6 3. c4 Bb4+"
+      },
+      {
+        "name": "Knight Dance",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Nc3 Bb4 7. Nd5 Bxd2+ 8. Nxd2 Nb4 9. Nxb4 Qxb4"
+      },
+      {
+        "name": "Solid Center",
+        "moves": "1. d4 e5 2. e3 exd4 3. exd4 d5"
+      },
+      {
+        "name": "Equalizer Pin",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Nc3 Nxe5 5. Nxe5 Qxe5 6. e4 Bb4"
+      },
+      {
+        "name": "Pawn Shatter",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Nc3 Nxe5 5. Bf4 Nxf3+ 6. gxf3 d6"
+      },
+      {
+        "name": "Queen's Peril",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Nc3 Bb4 7. Rb1 Qa3 8. Rb3 Qa5"
+      },
+      {
+        "name": "Bishop Guard",
+        "moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2 6. Nc3 Bb4 7. Rb1 Qa3 8. Nd5 Ba5"
+      }
+    ]
+  },
+  {
+    "opening": "French Defense",
+    "variations": [
+      {
+        "name": "Center Explosion",
+        "moves": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. c3 cxd4 5. cxd4 dxe4 6. Nxe4 Bb4+ 7. Bd2 Qxd4 8. Qa4+ Nc6"
+      },
+      {
+        "name": "Pawn Snatcher",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Nc6 6. Be2 cxd4 7. cxd4 Nge7 8. O-O Nf5 9. Be3 Qxb2 10. Nbd2 Be7"
+      },
+      {
+        "name": "Central Takedown",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Nc6 6. Be2 cxd4 7. cxd4 Nge7 8. O-O Nf5 9. Nc3 Nfxd4 10. Nxd4 Qxd4"
+      },
+      {
+        "name": "Calculated Heist",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Nc6 6. Bd3 cxd4 7. cxd4 Bd7 8. O-O Nxd4 9. Nxd4 Qxd4 10. Nc3 a6"
+      },
+      {
+        "name": "The Unpin",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7 6. Nc3 Nbc6 7. Bb5 Bd7"
+      },
+      {
+        "name": "Central Majority",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7 6. Nc3 Nbc6 7. Nxc6 Nxc6"
+      },
+      {
+        "name": "Poison Pawn",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. exf6 hxg5 7. fxg7 Rg8 8. Qh5 Qf6"
+      },
+      {
+        "name": "Knight's Tempo",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Qxd4 Nc6 6. Bb5 Ne7"
+      },
+      {
+        "name": "Gifted Center",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. dxc5 Bxc5"
+      },
+      {
+        "name": "Center Riposte",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. Nf3 c5 6. Bg5 Qb6"
+      },
+      {
+        "name": "Quiet Knight",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Nf6 5. Nf3 Bb4 6. Bd2 O-O"
+      },
+      {
+        "name": "Bishop Swap",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. Nf3 Nb4 6. O-O Nxd3"
+      },
+      {
+        "name": "Bishop Tempo",
+        "moves": "1. e4 e6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bf3 c5 6. Ne2 Be7"
+      },
+      {
+        "name": "Bishop's Snipe",
+        "moves": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. c3 cxd4 5. cxd4 dxe4 6. Nxe4 Bb4+ 7. Nc3 Nf6 8. Nf3 O-O 9. Bd3 b6 10. O-O Bb7"
+      },
+      {
+        "name": "Bishop Wrecker",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. bxc3 Ne4 8. Bd3 Nxd2 9. Qxd2 c5"
+      },
+      {
+        "name": "Tempo Trap",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Nf6 6. Nf3 O-O 7. Be2 dxc4"
+      },
+      {
+        "name": "Bishop's Path",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. c3 Bd6"
+      },
+      {
+        "name": "Rapid Development",
+        "moves": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 Qxd5 5. dxc5 Bxc5"
+      },
+      {
+        "name": "Symmetry Pin",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. c3 Bg4"
+      },
+      {
+        "name": "Queen Jaunt",
+        "moves": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 Qxd5 5. Ngf3 cxd4 6. Bc4 Qd6 7. O-O Nf6 8. Nb3 Nc6 9. Nbxd4 Nxd4 10. Nxd4 Be7"
+      },
+      {
+        "name": "The Standoff",
+        "moves": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. Ngf3 cxd4 5. Nxd4 Nc6 6. Bb5 Ne7"
+      },
+      {
+        "name": "Pawn Break",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bh4 g5"
+      },
+      {
+        "name": "Mirror Defense",
+        "moves": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4"
+      },
+      {
+        "name": "Queenside Strangle",
+        "moves": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Nc6 6. a3 c4 7. Nbd2 Na5 8. Be2 Bd7"
+      },
+      {
+        "name": "Castle Wrecker",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. bxc3 Ne4 8. Qg4 g6 9. Bd3 Nxd2 10. Kxd2 c5"
+      },
+      {
+        "name": "Center Challenge",
+        "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 cxd4 8. Nxd4 Bc5 9. Qd2 O-O"
+      }
+    ]
+  }
+]

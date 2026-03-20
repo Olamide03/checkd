@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.git/
+supabase/
+.env*
+.vercel/
+*.mp4
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
